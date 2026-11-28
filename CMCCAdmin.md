@@ -13,7 +13,7 @@
 telnet 192.168.1.1 23
 ```
 用户名**root**，密码**Pon521** 
-进入目录**/userconfig/cfg** 用ls命令可以看到下面三个文件
+进入目录/userconfig/cfg 用ls命令可以看到下面三个文件
 - db_backup_cfg.xml
 - db_default_cfg.xml
 - db_user_cfg.xml

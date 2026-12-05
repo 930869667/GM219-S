@@ -28,4 +28,7 @@ tftp -l db_xxx_cfg.xml -p 192.168.1.5
 ```shell
 offzip -a db_user_cfg.xml C:\Temp 0
 ```
-在解压的文件中查找CMCCAdmin就可以看到明文密码
+在解压的文件中查找CMCCAdmin就可以看到明文密码 (用下面命令定位哪个文件包含密码)
+```shell
+findstr "CMCCAdmin" *.*
+```
